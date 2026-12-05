@@ -1,4 +1,5 @@
 import os
+# One line, one route, one week.
 
 # Writes the one-line plan to the gate file.
 LINE = (
